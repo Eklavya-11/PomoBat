@@ -1,0 +1,23 @@
+{
+  "version": "1.6.0",
+  "notes": "See https://github.com/Eklavya-11/pomobat/releases/tag/v1.6.0 for release notes.",
+  "pub_date": "2026-05-04T13:12:50Z",
+  "platforms": {
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSemYwTjJ0Wk1NYm4vT1VwWGlzREpMTUhTckU5ZElVbkFKb0x0b3MzVWIyVHJ4dk5WZDVuWDhnR2J4WFBtRmR3a2pibXhuZDk4VE9LZ0NWMDk4emN2WjV4aU9TSU45eGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc3ODU4NTU5CWZpbGU6UG9tb0JhdF8xLjYuMF9hYXJjaDY0LmRtZwp4Z1pkM1NOTERDNFJLVGd4b1MzWlpWOFJuM2VaNGFpRGtIZjlkdENTRy8vQllKcFRDY1gyS1VCOHdUSEJHcDNDK0hLNy9yc1ZreDMrb2ZxVFg2YllEdz09Cg==",
+      "url": "https://github.com/Eklavya-11/pomobat/releases/download/v1.6.0/PomoBat_1.6.0_amd64.AppImage"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSemYwTjJ0Wk1NYm4vT1VwWGlzREpMTUhTckU5ZElVbkFKb0x0b3MzVWIyVHJ4dk5WZDVuWDhnR2J4WFBtRmR3a2pibXhuZDk4VE9LZ0NWMDk4emN2WjV4aU9TSU45eGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc3ODU4NTU5CWZpbGU6UG9tb0JhdF8xLjYuMF9hYXJjaDY0LmRtZwp4Z1pkM1NOTERDNFJLVGd4b1MzWlpWOFJuM2VaNGFpRGtIZjlkdENTRy8vQllKcFRDY1gyS1VCOHdUSEJHcDNDK0hLNy9yc1ZreDMrb2ZxVFg2YllEdz09Cg==",
+      "url": "https://github.com/Eklavya-11/pomobat/releases/download/v1.6.0/PomoBat.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSemYwTjJ0Wk1NYm4vT1VwWGlzREpMTUhTckU5ZElVbkFKb0x0b3MzVWIyVHJ4dk5WZDVuWDhnR2J4WFBtRmR3a2pibXhuZDk4VE9LZ0NWMDk4emN2WjV4aU9TSU45eGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc3ODU4NTU5CWZpbGU6UG9tb0JhdF8xLjYuMF9hYXJjaDY0LmRtZwp4Z1pkM1NOTERDNFJLVGd4b1MzWlpWOFJuM2VaNGFpRGtIZjlkdENTRy8vQllKcFRDY1gyS1VCOHdUSEJHcDNDK0hLNy9yc1ZreDMrb2ZxVFg2YllEdz09Cg==",
+      "url": "https://github.com/Eklavya-11/pomobat/releases/download/v1.6.0/PomoBat.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSemYwTjJ0Wk1NYm4vT1VwWGlzREpMTUhTckU5ZElVbkFKb0x0b3MzVWIyVHJ4dk5WZDVuWDhnR2J4WFBtRmR3a2pibXhuZDk4VE9LZ0NWMDk4emN2WjV4aU9TSU45eGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc3ODU4NTU5CWZpbGU6UG9tb0JhdF8xLjYuMF9hYXJjaDY0LmRtZwp4Z1pkM1NOTERDNFJLVGd4b1MzWlpWOFJuM2VaNGFpRGtIZjlkdENTRy8vQllKcFRDY1gyS1VCOHdUSEJHcDNDK0hLNy9yc1ZreDMrb2ZxVFg2YllEdz09Cg==",
+      "url": "https://github.com/Eklavya-11/pomobat/releases/download/v1.6.0/PomoBat_1.6.0_x64-setup.exe"
+    }
+  }
+}
