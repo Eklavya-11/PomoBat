@@ -40,7 +40,7 @@ It’s built using [Tauri 2](https://tauri.app), [Rust](https://www.rust-lang.or
 - **Always-on-top mode** — keep the timer visible above other windows if needed  
 - **WebSocket support** — optional local server for integrations, overlays, or automation  
 - **Logging system** — rotating logs with quick access to the log directory  
-- **Quotes Section** - Batman inspirational quotes
+- **Quotes Section** - Batman quotes
   
 ## Statistics
 
