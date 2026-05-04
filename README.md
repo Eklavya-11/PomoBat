@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="PomoBat" src=".github/images/pomobat-title.png" width="800px">
+  <img alt="PomoBat" src="./images/logo.png" width="150px">
 </div>
 <div align="center">
   <img alt="PomoBat in action" src=".github/images/pomobat-screens.png" width="800px">
@@ -16,7 +16,6 @@
 - [Install](#install)
 - [WebSocket API](#websocket-api)
 - [Development](#development)
-- [License](#license)
 
 ## Overview
 
@@ -41,10 +40,10 @@ It’s built using [Tauri 2](https://tauri.app), [Rust](https://www.rust-lang.or
 - **Always-on-top mode** — keep the timer visible above other windows if needed  
 - **WebSocket support** — optional local server for integrations, overlays, or automation  
 - **Logging system** — rotating logs with quick access to the log directory  
-
+- **Quotes Section** - Batman inspirational quotes
+  
 ## Statistics
 
-c
 PomoBat records each completed session and presents insights across three perspectives:  
 a daily breakdown (including hourly distribution), a weekly summary with streaks, and a year-long heatmap covering 52 weeks.
 
