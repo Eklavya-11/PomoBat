@@ -2,9 +2,8 @@
   <img alt="PomoBat" src="./images/logo.png" width="150px">
 </div>
 <div align="center">
-  <img alt="PomoBat in action" src=".github/images/pomobat-screens.png" width="800px">
+  <img alt="PomoBat in action" src=".github/images/pomobat-screen.png" width="800px">
 </div>
-
 <p align="center">A clean and elegant Pomodoro timer for focused work.</p>
 
 ---
@@ -14,8 +13,6 @@
 - [Statistics](#statistics)
 - [Themes](#themes)
 - [Install](#install)
-- [WebSocket API](#websocket-api)
-- [Development](#development)
 
 ## Overview
 
@@ -47,16 +44,9 @@ It’s built using [Tauri 2](https://tauri.app), [Rust](https://www.rust-lang.or
 PomoBat records each completed session and presents insights across three perspectives:  
 a daily breakdown (including hourly distribution), a weekly summary with streaks, and a year-long heatmap covering 52 weeks.
 
-<div align="center">
-  <img alt="PomoBat statistics window" src=".github/images/pomobat-stats.png" width="800px">
-</div>
-
 ## Themes
 
 The app includes 38 ready-to-use themes and also allows fully custom themes with instant updates.
-
-![Screenshots of PomoBat using various themes](.github/images/pomobat-themes-preview.png)
-
 For the complete theme list and instructions on creating your own, check [THEMES.md](./THEMES.md).
 
 ## Install
@@ -86,3 +76,9 @@ Other environments like KDE Plasma, XFCE, Cinnamon, and MATE support tray icons 
 
 ```sh
 brew install --cask pomobat
+```
+
+## Personal Customisation & Acknowledgements
+
+PomoBat is a version I customised for my own workflow and productivity needs, with additional features, tweaks, and personal touches.
+Special thanks to **Christopher Murphy** for the original project and inspiration that made this customisation possible.
